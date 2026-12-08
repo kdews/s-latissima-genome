@@ -108,4 +108,4 @@ module load "${R_mods[@]}"
 # Run analysis of OrthoFinder results in R
 cmd="Rscript $r_script $assembly_file ${indir}/ $res_dir $ragout_dir Saccharina_latissima $scripts_dir"
 echo "$cmd"
-# $cmd
+$cmd
